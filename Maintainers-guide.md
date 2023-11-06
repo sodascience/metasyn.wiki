@@ -10,6 +10,8 @@ To create a new release you first need to update your local branch:
 git checkout main && git pull
 ```
 
+Then you need to edit `docs/source.conf.py` to change the version there and commit the change.
+
 Then you need to create a new tag for the new release. For release x.y.z use:
 
 ```bash
