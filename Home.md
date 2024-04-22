@@ -5,3 +5,4 @@ This page is meant to help maintainers with maintaining the metasyn package. The
 ## Index
 
 - [Create a new release](https://github.com/sodascience/metasyn/wiki/Create-a-new-release).
+- [Yearly maintenance update](https://github.com/sodascience/metasyn/wiki/Yearly-update).
