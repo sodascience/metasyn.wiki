@@ -1,5 +1,3 @@
-# Welcome to the metasyn wiki!
-
 This page is meant to help maintainers with maintaining the metasyn package. The user/development documentation is available on [readthedocs](https://metasyn.readthedocs.io/en/latest/index.html).
 
 ## Index
