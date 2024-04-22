@@ -1,8 +1,4 @@
-# Maintainer guide/help page
-
-This page is meant to help maintainers with maintaining the metasyn package. The user/development documentation is available on [readthedocs](https://metasyn.readthedocs.io/en/latest/index.html).
-
-### How to create a new release
+## How to create a new release
 
 #### 1. Update your local branch
 
