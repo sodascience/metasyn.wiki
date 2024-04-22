@@ -4,15 +4,23 @@ This page is meant to help maintainers with maintaining the metasyn package. The
 
 ### How to create a new release
 
-To create a new release you first need to update your local branch:
+#### 1. Update your local branch
 
 ```bash
 git checkout main && git pull
 ```
 
-Then you need to edit `docs/source.conf.py` to change the version there and commit the change.
+#### 2. Edit `docs/source/conf.py` 
 
-Then you need to create a new tag for the new release. For release x.y.z use:
+Change the version there and commit the change.
+
+#### 3. Edit `docs/source/usage/cli.py`
+
+Change the versions from the old to the new ones in this file.
+
+#### 4. Create a new tag
+
+For release x.y.z use:
 
 ```bash
 git tag -a "v{x}.{y}.{z}" -m "Version {x}.{y}.{z}"
@@ -20,11 +28,13 @@ git tag -a "v{x}.{y}.{z}" -m "Version {x}.{y}.{z}"
 
 Where you replace the `{x}` with the actual version number.
 
-Then push the tags to GitHub:
+#### 5. Push the tag to GitHub
 
 ```bash
 git push --tags
 ```
+
+#### 6. Create a new release
 
 Then go to the [https://github.com/sodascience/metasyn/releases](releases) page on GitHub and push the `Draft a new release` button at the top.
 
