@@ -1,37 +1,30 @@
 ## How to create a new release
 
-#### 1. Update your local branch
+#### 1. Check out the develop branch
 
 ```bash
-git checkout main && git pull
+git checkout develop && git pull
 ```
 
-#### 2. Edit `docs/source/conf.py` 
+#### 2. Edit documentation for the new version
 
-Change the version there and commit the change.
+Change the versions from the old to the new ones in these files:
+- in `docs/source/conf.py`
+- in `docs/source/usage/cli.rst`
 
-#### 3. Edit `docs/source/usage/cli.py`
+Commit these files with the message `Bump version to X.Y.Z` (replace X.Y.Z with the new version) and push. This commit may be done directly on the develop branch.
 
-Change the versions from the old to the new ones in this file.
+#### 3. Merge from develop into main
 
-#### 4. Create a new tag
+- Create a pull request ([click!](https://github.com/sodascience/metasyn/compare/main...develop)) from develop into main. Give it the name "Release X.Y.Z"
+- Merge it (DON'T SQUASH!, use a merge commit)
 
-For release x.y.z use:
-
-```bash
-git tag -a "v{x}.{y}.{z}" -m "Version {x}.{y}.{z}"
-```
-
-Where you replace the `{x}` with the actual version number.
-
-#### 5. Push the tag to GitHub
-
-```bash
-git push --tags
-```
-
-#### 6. Create a new release
+#### 4. Create a new release
 
 Then go to the [https://github.com/sodascience/metasyn/releases](releases) page on GitHub and push the `Draft a new release` button at the top.
 
-There you select the tag you have created (v{x}.{y}.{z}) and use the title `Version {x}.{y}.{z}`. You should then summarize the major/minor changes in the release below.
+Create a new tag from the main branch with the new version, e.g., like so:
+
+![image](https://github.com/user-attachments/assets/85d53d21-18f1-451e-93c2-4ed3a7303f82)
+
+Use the title `Version X.Y.Z`. You should then summarize the major/minor changes in the release text, feel free to use the autofill but also describe it in natural language.
