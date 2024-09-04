@@ -23,7 +23,7 @@ Commit these files with the message `Bump version to X.Y.Z` (replace X.Y.Z with 
 
 Then go to the [https://github.com/sodascience/metasyn/releases](releases) page on GitHub and push the `Draft a new release` button at the top.
 
-Create a new tag from the main branch with the new version, e.g., like so:
+Create a new tag __from the main branch__ with the new version, e.g., like so:
 
 ![image](https://github.com/user-attachments/assets/85d53d21-18f1-451e-93c2-4ed3a7303f82)
 
