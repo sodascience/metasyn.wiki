@@ -10,7 +10,7 @@ git checkout develop && git pull
 
 Change the versions from the old to the new ones in these files:
 - in `docs/source/conf.py`
-- in `docs/source/usage/cli.rst`
+- in `docs/source/cli.rst`
 
 Commit these files with the message `Bump version to X.Y.Z` (replace X.Y.Z with the new version) and push. This commit may be done directly on the develop branch.
 
