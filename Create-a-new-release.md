@@ -28,3 +28,13 @@ Create a new tag __from the main branch__ with the new version, e.g., like so:
 ![image](https://github.com/user-attachments/assets/85d53d21-18f1-451e-93c2-4ed3a7303f82)
 
 Use the title `Version X.Y.Z`. You should then summarize the major/minor changes in the release text, feel free to use the autofill but also describe it in natural language.
+
+
+#### 5. Rebase develop on main and push with the new tag
+
+```
+git fetch
+git checkout develop
+git rebase main
+git push
+```
