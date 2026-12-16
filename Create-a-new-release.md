@@ -6,7 +6,11 @@
 git checkout develop && git pull
 ```
 
-#### 2. Edit documentation for the new version
+#### 2. Check whether the GMF version needs to be updated
+
+This needs to be done if the schema has changed. Minor version for small added features, major update for breaking changes.
+
+#### 3. Edit documentation for the new version
 
 Change the versions from the old to the new ones in these files:
 - in `docs/source/conf.py`
@@ -14,12 +18,12 @@ Change the versions from the old to the new ones in these files:
 
 Commit these files with the message `Bump version to X.Y.Z` (replace X.Y.Z with the new version) and push. This commit may be done directly on the develop branch.
 
-#### 3. Merge from develop into main
+#### 4. Merge from develop into main
 
 - Create a pull request ([click!](https://github.com/sodascience/metasyn/compare/main...develop)) from develop into main. Give it the name "Release X.Y.Z"
 - Merge it (DON'T SQUASH!, use a merge commit)
 
-#### 4. Create a new release
+#### 5. Create a new release
 
 Then go to the [https://github.com/sodascience/metasyn/releases](releases) page on GitHub and push the `Draft a new release` button at the top.
 
@@ -30,7 +34,7 @@ Create a new tag __from the main branch__ with the new version, e.g., like so:
 Use the title `Version X.Y.Z`. You should then summarize the major/minor changes in the release text, feel free to use the autofill but also describe it in natural language.
 
 
-#### 5. Rebase develop on main and push with the new tag
+#### 6. Rebase develop on main and push with the new tag
 
 ```
 git fetch
